@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7f3">
+<meta name="description" content="Discover the games created by NepGames, an independent game developer.">
+<title>NepGames — Games</title>
+<style>
+:root{color-scheme:light;--bg:#f6f7f3;--surface:#fff;--ink:#22332c;--muted:#5d6b62;--green:#35634f;--line:#dce3da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh;display:flex;flex-direction:column}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #b47746;outline-offset:4px;border-radius:6px}.wrap{width:min(1080px,calc(100% - 56px));margin:0 auto}.nav{display:flex;justify-content:space-between;align-items:center;min-height:86px;gap:22px}.brand{display:inline-flex;align-items:center;gap:11px;font-size:23px;font-weight:850;letter-spacing:-.055em}.mark{display:grid;place-items:center;background:var(--green);width:38px;height:38px;border-radius:12px;color:white;font-size:22px;font-weight:900}.navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:650;color:var(--muted)}.navlinks a:hover,.legal a:hover,.footer a:hover{text-decoration:underline;text-underline-offset:4px}.intro{padding:70px 0 55px;max-width:680px}.intro h1{font-size:clamp(45px,7vw,76px);letter-spacing:-.07em;line-height:1.03;margin:0 0 18px;font-weight:830}.intro p{font-size:20px;color:var(--muted);margin:0;max-width:520px}.section-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px;margin:0 0 24px}.section-heading h2{font-size:24px;letter-spacing:-.045em;margin:0}.game-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}.game-card{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--surface);min-height:320px;box-shadow:0 4px 18px #26382c08;transition:box-shadow .2s,border-color .2s}.game-card:hover{border-color:#9eb6a3;box-shadow:0 12px 30px #26382c12}.game-link{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:320px}.game-link:focus-visible .game-art,.game-link:focus-visible .game-body{outline:3px solid #a26b3e;outline-offset:-4px}.game-art{position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 65% 24%,#f9f5dd 0,transparent 65%),#dce8da;min-height:300px;padding:35px;isolation:isolate}.orbit{position:absolute;border-radius:50%;width:390px;aspect-ratio:1;border:1px solid #839e8760;right:-140px;top:-170px;z-index:-1}.orbit.second{width:480px;right:-185px;top:-215px}.board{width:min(248px,100%);aspect-ratio:1/1.14;border:7px solid #a7bca5;border-bottom:3px dashed #729c85;background:#eaf0e3;border-radius:17px 17px 3px 3px;position:relative;transform:rotate(-7deg);box-shadow:0 18px 40px #355b4225;margin-bottom:15px}.ball{position:absolute;width:var(--d);aspect-ratio:1;left:var(--x);top:var(--y);background:var(--c);border-radius:50%;display:grid;place-items:center;font-size:var(--f,15px);font-weight:830;color:#473c33;box-shadow:0 3px 0 #4b654214,inset 0 1px 0 #ffffff55}.aim{position:absolute;bottom:3%;left:49%;height:38%;border-left:2px dashed #7a9b85;transform:rotate(33deg);transform-origin:bottom}.aim:after{content:"";position:absolute;width:28px;aspect-ratio:1;border:1px dashed #7a9b85;border-radius:50%;top:-12px;left:-15px}.launch{position:absolute;left:43%;top:105%;background:#eca984;width:15%}.bands{position:absolute;left:43%;top:100%;width:15%;height:15%;border-left:3px solid #96a28b;border-right:3px solid #96a28b;transform:perspective(60px) rotateX(-40deg)}.game-body{padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.category{color:var(--green);font-size:13px;font-weight:700;margin:0 0 10px}.game-body h3{font-size:clamp(36px,4.5vw,55px);line-height:1;letter-spacing:-.07em;margin:0 0 9px}.game-body h3 span{color:#6f957e}.subtitle{font-weight:650;font-size:17px;margin:0 0 18px}.description{color:var(--muted);margin:0 0 26px;max-width:370px}.cta{display:inline-flex;gap:26px;align-items:center;color:#fff;background:var(--green);padding:12px 18px;border-radius:10px;font-weight:700;font-size:14px}.game-link:hover .cta{background:#264e3e}.legal{display:flex;align-items:center;gap:18px;color:var(--muted);font-size:13px;padding:14px 2px 0;flex-wrap:wrap}.catalog{padding-bottom:76px}.footer{border-top:1px solid var(--line);padding:25px 0 33px;margin-top:auto}.footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer p{margin:0;color:var(--muted);font-size:13px}.footer a{color:var(--green);font-size:14px;font-weight:650}
+@media(max-width:720px){.wrap{width:calc(100% - 36px)}.intro{padding:42px 0 40px}.intro p{font-size:18px}.game-link{grid-template-columns:1fr}.game-body{padding:28px}.game-art{padding:36px;min-height:320px}.catalog{padding-bottom:48px}.nav{min-height:72px;gap:10px}.navlinks{gap:16px}.brand{font-size:21px}.mark{width:34px;height:34px;font-size:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.game-card{transition:none}}
+/* Add another game-listing article inside .game-grid for each future game.
+   When multiple games are listed, add class "multi" to .game-grid. */
+.game-grid.multi .game-link{grid-template-columns:1fr}.game-grid.multi .game-art{min-height:250px}.game-grid.multi .game-body{padding:27px}.game-grid.multi .game-body h3{font-size:38px}
+</style>
+</head>
+<body>
+<header class="wrap"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html"><span class="mark" aria-hidden="true">N</span>NepGames</a><div class="navlinks"><a href="#games" aria-current="page">Games</a><a href="mailto:nepnepthrys@gmail.com">Contact</a></div></nav></header>
+<main class="wrap">
+<section class="intro"><h1>Small games.<br>Big satisfaction.</h1><p>NepGames is an independent game developer creating fun, approachable experiences.</p></section>
+<section class="catalog" id="games" aria-labelledby="games-title">
+<div class="section-heading"><h2 id="games-title">Our games</h2></div>
+<div class="game-grid">
+<article class="game-listing">
+<div class="game-card">
+<a class="game-link" href="slingsum.html" aria-label="Explore SlingSum: 2048 Physics Puzzle">
+<div class="game-art" aria-hidden="true"><div class="orbit"></div><div class="orbit second"></div><div class="board">
+<span class="ball" style="--d:15%;--x:10%;--y:10%;--c:#f3dfa7">2</span>
+<span class="ball" style="--d:17%;--x:74%;--y:10%;--c:#edc58d">4</span>
+<span class="ball" style="--d:24%;--x:38%;--y:14%;--c:#e68f7b;--f:17px">16</span>
+<span class="ball" style="--d:29%;--x:12%;--y:44%;--c:#ad99c9;--f:20px">64</span>
+<span class="ball" style="--d:19%;--x:70%;--y:49%;--c:#eda982">8</span>
+<span class="ball" style="--d:17%;--x:18%;--y:77%;--c:#edc58d">4</span>
+<span class="ball" style="--d:24%;--x:67%;--y:76%;--c:#d58ea5;--f:17px">32</span>
+<div class="aim"></div><div class="bands"></div><span class="ball launch">2</span>
+</div></div>
+<div class="game-body"><p class="category">Puzzle · Mobile</p><h3>Sling<span>Sum</span></h3><p class="subtitle">2048 Physics Puzzle</p><p class="description">Aim, bounce and merge. A colourful physics-based twist on number puzzles, where every shot can spark a chain reaction.</p><span class="cta">View game <span aria-hidden="true">→</span></span></div>
+</a>
+</div>
+<div class="legal"><a href="slingsum/privacy.html">Privacy policy</a><a href="slingsum/support.html">Support</a></div>
+</article>
+<!-- Future games: copy the game-listing article, update the route, artwork, text and legal links,
+     and add the "multi" class to the game-grid container for a multi-game layout. -->
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><p>© 2026 NepGames</p><a href="mailto:nepnepthrys@gmail.com">Contact NepGames</a></div></footer>
+</body></html>
